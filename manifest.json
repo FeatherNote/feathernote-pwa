@@ -1,7 +1,7 @@
 {
   "name": "飛羽錄｜FeatherNote",
   "short_name": "飛羽錄",
-  "description": "多鸚鵡技能樹 × 健康磅重離線 PWA",
+  "description": "多隻小雞技能樹 × 健康磅重記錄",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
