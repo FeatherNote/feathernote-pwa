@@ -1,9 +1,10 @@
-const CACHE_NAME = 'feathernote-v2';
+const CACHE_NAME = 'feathernote-v3';
 const ASSETS = [
   './',
   './index.html',
   './styles.css',
-  './manifest.json'
+  './manifest.json',
+  './icon.png'
 ];
 
 self.addEventListener('install', e => {
