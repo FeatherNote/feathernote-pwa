@@ -138,13 +138,13 @@
 
         <form id="trainingForm" class="space-y-3">
           <div class="grid grid-cols-2 gap-2.5">
-            <div>
+            <div class="min-w-0">
               <label class="block text-[11px] font-semibold text-brand-muted mb-1">日期</label>
-              <input id="trDate" type="date" required class="w-full rounded-xl border border-gray-200 px-3 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
+              <input id="trDate" type="date" required class="w-full min-w-0 max-w-full rounded-xl border border-gray-200 px-2.5 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
             </div>
-            <div>
+            <div class="min-w-0">
               <label class="block text-[11px] font-semibold text-brand-muted mb-1">練習時間（分鐘）</label>
-              <input id="trDuration" type="number" min="1" max="60" value="4" class="w-full rounded-xl border border-gray-200 px-3 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
+              <input id="trDuration" type="number" min="1" max="60" value="4" class="w-full min-w-0 max-w-full rounded-xl border border-gray-200 px-2.5 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
             </div>
           </div>
 
@@ -154,24 +154,24 @@
           </div>
 
           <div class="grid grid-cols-2 gap-2.5">
-            <div>
+            <div class="min-w-0">
               <label class="block text-[11px] font-semibold text-brand-muted mb-1">今次結果</label>
-              <select id="trOutcome" class="w-full rounded-xl border border-gray-200 px-3 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30">
+              <select id="trOutcome" class="w-full min-w-0 rounded-xl border border-gray-200 px-3 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30">
                 <option value="順暢完成">順暢完成</option>
                 <option value="部分做到">部分做到</option>
                 <option value="有遲疑">有遲疑</option>
                 <option value="退縮／想咬">退縮／想咬</option>
               </select>
             </div>
-            <div>
+            <div class="min-w-0">
               <label class="block text-[11px] font-semibold text-brand-muted mb-1">零食獎勵</label>
-              <input id="trReward" type="text" placeholder="例：Toppings" class="w-full rounded-xl border border-gray-200 px-3 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
+              <input id="trReward" type="text" placeholder="例：Toppings" class="w-full min-w-0 rounded-xl border border-gray-200 px-3 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
             </div>
           </div>
 
           <div>
             <label class="block text-[11px] font-semibold text-brand-muted mb-1">環境／狀態備註（可選）</label>
-            <input id="trNote" type="text" placeholder="例：有環境聲/分心" class="w-full rounded-xl border border-gray-200 px-3 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
+            <input id="trNote" type="text" placeholder="例：環境原因導致分心" class="w-full rounded-xl border border-gray-200 px-3 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
           </div>
 
           <button type="submit" class="w-full py-2.5 rounded-xl bg-brand-green text-white text-sm font-bold shadow-sm active:scale-[0.98] transition">
@@ -231,13 +231,13 @@
 
         <form id="healthForm" class="space-y-3">
           <div class="grid grid-cols-2 gap-2.5">
-            <div>
+            <div class="min-w-0">
               <label class="block text-[11px] font-semibold text-brand-muted mb-1">日期</label>
-              <input id="hlDate" type="date" required class="w-full rounded-xl border border-gray-200 px-3 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
+              <input id="hlDate" type="date" required class="w-full min-w-0 max-w-full rounded-xl border border-gray-200 px-2.5 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
             </div>
-            <div>
+            <div class="min-w-0">
               <label class="block text-[11px] font-semibold text-brand-muted mb-1">磅重（g）</label>
-              <input id="hlWeight" type="number" step="0.1" min="5" max="2000" placeholder="例：68.5" required class="w-full rounded-xl border border-gray-200 px-3 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
+              <input id="hlWeight" type="number" step="0.1" min="5" max="2000" placeholder="例：68.5" required class="w-full min-w-0 max-w-full rounded-xl border border-gray-200 px-2.5 py-2 text-sm bg-brand-cream/40 focus:outline-none focus:ring-2 focus:ring-brand-green/30" />
             </div>
           </div>
 
@@ -274,6 +274,10 @@
         <div id="healthLogList" class="space-y-2 max-h-60 overflow-y-auto no-scrollbar"></div>
       </div>
     </section>
+
+    <footer class="text-[10px] text-brand-muted text-center px-2 pt-1 pb-4 leading-relaxed">
+      ※ 飛羽錄僅供日常訓練與體重記錄參考，並不構成獸醫醫療診斷。如小雞出現持續炸毛、拒食、喘氣或體重驟跌，請盡快聯絡註冊鳥類獸醫。
+    </footer>
   </main>
 
   <!-- 底部雙分頁導覽列 -->
@@ -405,11 +409,11 @@
         tip: '提醒：每次練 3 分鐘就夠，佢食完行開即刻收手，唔好強求。'
       },
       {
-        id: 'target', lesson: 3, locked: false, name: '目標棒 Target', cat: '基礎適應', col: 12.5, row: 80, prereq: ['hand_ok'],
-        goal: '建立萬能溝通工具，之後教轉圈、上秤、入籠都係靠目標棒引導，唔使硬捉。',
+        id: 'target', lesson: 3, locked: false, name: '啄棒引導（跟住支棒）', cat: '基礎適應', col: 12.5, row: 80, prereq: ['hand_ok'],
+        goal: '建立萬能溝通工具，之後教轉圈、上秤、入籠都係靠呢支棒引導，唔使硬捉。',
         steps: [
-          '準備一支乾淨長竹籤或筷子，放喺離佢嘴仔 2–3cm 位置。',
-          '只要佢好奇伸頭輕啄一下支棒，即刻講「Good！」（或按 Clicker）。',
+          '準備一支乾淨竹籤、筷子或飲管做引導棒，放喺離佢嘴仔 2–3cm 位置。',
+          '只要佢好奇伸頭輕啄一下棒尖，即刻講「Good！」（或按 Clicker）。',
           '標記完即刻畀一細啖零食，重複 5–8 次佢就會明「啄棒＝有賞」。'
         ],
         tip: '提醒：唔好用支棒篤到佢個嘴，要由佢主動伸頭過嚟掂。'
@@ -429,7 +433,7 @@
         goal: '令小雞自願企上電子秤磅重，無壓力追蹤每日體重變化。',
         steps: [
           '將電子秤平放枱面，喺秤面放幾粒零食由佢自己行上去食。',
-          '熟習後用目標棒引導佢踩上秤面企定 2–3 秒。',
+          '熟習後用引導棒引導佢踩上秤面企定 2–3 秒。',
           '見佢站穩唔郁即刻標記「Good！」＋獎勵。'
         ],
         tip: '提醒：如果佢怕平滑膠面，可以喺秤面鋪張薄紙巾（先歸零）。'
@@ -438,7 +442,7 @@
         id: 'cage_in', lesson: 6, locked: false, name: '自願返籠', cat: '日常配合', col: 37.5, row: 62, prereq: ['target'],
         goal: '避免放飛完要追住捉返入籠，減少人雀角力同驚嚇。',
         steps: [
-          '平時放飛中途，間中用目標棒引佢入籠食粒零食，但唔好關門。',
+          '平時放飛中途，間中用引導棒引佢入籠食粒零食，但唔好關門。',
           '再放出嚟繼續玩，令佢唔覺得「入籠＝無得玩」。',
           '之後配合口令「返屋企」引導佢行入去，食完先輕輕關門。'
         ],
@@ -458,8 +462,8 @@
         id: 'turn', lesson: 8, locked: false, name: '轉圈 Turn', cat: '互動花式', col: 62.5, row: 12, prereq: ['target'],
         goal: '最容易成功嘅入門花式，幫小雞建立自信同增加互動樂趣。',
         steps: [
-          '先喺佢面前出示目標棒，引起佢注意。',
-          '用目標棒繞住佢頭頂左邊或右邊慢慢畫一個細圈。',
+          '先喺佢面前出示引導棒，引起佢注意。',
+          '用引導棒繞住佢頭頂左邊或右邊慢慢畫一個細圈。',
           '等佢跟住轉返轉頭完成一圈，即刻標記「Good！」＋獎勵。'
         ],
         tip: '提醒：初學可以分半圈獎一次，熟咗先一次過畫成個圈。'
@@ -478,7 +482,7 @@
         id: 'nod', lesson: 10, locked: false, name: '點頭搖頭', cat: '互動花式', col: 62.5, row: 50, prereq: ['target'],
         goal: '訓練細微動作配合同專注力，唔使郁大範圍都玩到。',
         steps: [
-          '用目標棒放喺佢視線前方，輕輕上下郁動 2–3cm。',
+          '用引導棒放喺佢視線前方，輕輕上下郁動 2–3cm。',
           '佢跟住點一下頭就即刻標記獎勵；左右搖頭就用同樣方法。',
           '動作熟練後慢慢加入口令「點頭」或「搖頭」。'
         ],
@@ -489,7 +493,7 @@
         goal: '提升小雞膽量同身體協調度，進一步強化佢對你隻手嘅信任。',
         steps: [
           '用拇指同食指（或成隻手）圍出一個夠寬鬆嘅圓圈，唔好太窄。',
-          '喺圈另一邊伸入目標棒或零食，引佢行過個圈。',
+          '喺圈另一邊伸入引導棒或零食，引佢行過個圈。',
           '佢一鑽到頭甚至成個身穿過去，即刻讚「Good！」同畀獎勵。'
         ],
         tip: '提醒：千祈唔好用隻手夾實佢，要等佢自由自在穿過。'
@@ -850,7 +854,7 @@
       }
 
       if (logs.length === 0) {
-        list.innerHTML = `<p class="text-xs text-brand-muted text-center py-4">暫時未有訓練紀錄，由「隔籠安心」或者「目標棒」開始啦！</p>`;
+        list.innerHTML = `<p class="text-xs text-brand-muted text-center py-4">暫時未有訓練紀錄，由「隔籠安心」或者「啄棒引導」開始啦！</p>`;
         return;
       }
 
