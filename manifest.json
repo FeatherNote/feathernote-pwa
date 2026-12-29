@@ -1,0 +1,19 @@
+{
+  "name": "飛羽錄｜FeatherNote",
+  "short_name": "飛羽錄",
+  "description": "多鸚鵡技能樹 × 健康磅重離線 PWA",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F4EF",
+  "theme_color": "#2D6A4F",
+  "lang": "zh-HK",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%232D6A4F'/%3E%3Cpath fill='%23F6F4EF' d='M148 44c-34 2-62 18-82 48l-22 44 14 6 18-34 22 4c28-14 52-38 66-68h-16z'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
