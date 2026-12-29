@@ -1,4 +1,4 @@
-const CACHE_NAME = 'feathernote-v5';
+const CACHE_NAME = 'feathernote-v6';
 const ASSETS = [
   './',
   './index.html',
